@@ -1,0 +1,105 @@
+{
+  "llama_cpp": {
+    "version": "b11388",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b11388/llama-b11388-bin-win-vulkan-x64.zip",
+    "sha256": "0cc41db2e39901a3361ff8a1354e93a21cb1f4196768c261fbcbba2c33231458"
+  },
+  "models": {
+    "qwen3.5-2b": {
+      "label": "Qwen 3.5 2B",
+      "parameters": 2.3,
+      "licence": "Apache 2.0",
+      "published": "2026-02-28",
+      "note": "general, sees images",
+      "reasoning": true,
+      "tools": true,
+      "sees": true,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "Qwen3.5-2B-Q8_0.gguf",
+        "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/1c466474d208da1a7c4b8cb87ebcdac78f160e34/Qwen3.5-2B-Q8_0.gguf",
+        "size": 2012012800,
+        "sha256": "1b04acba824817554f4ce23639bc8495ff70453b8fcb047900c731521021f2c1"
+      },
+      "projector": {
+        "file": "mmproj-Qwen3.5-2B-F16.gguf",
+        "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/5d6d00d4a1799638a6a3e338739833dfe807a03f/mmproj-F16.gguf",
+        "size": 668227264,
+        "sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7"
+      }
+    },
+    "nemotron-3-nano-4b": {
+      "label": "Nemotron 3 Nano 4B",
+      "parameters": 4.0,
+      "licence": "NVIDIA Nemotron Open Model License",
+      "published": "2026-03-07",
+      "note": "general, tools",
+      "reasoning": true,
+      "tools": true,
+      "sees": false,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "NVIDIA-Nemotron-3-Nano-4B-Q8_0.gguf",
+        "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Nano-4B-GGUF/resolve/1f34a820af6e581a67ecedd5861e29bd74ae1842/NVIDIA-Nemotron-3-Nano-4B-Q8_0.gguf",
+        "size": 4233679008,
+        "sha256": "81d4c5931c42f34789267445139dbdb196073760b99e11fbc7067fa2d2d7d629"
+      }
+    },
+    "frognano-4b": {
+      "label": "FrogNano 4B",
+      "parameters": 4.7,
+      "licence": "Apache 2.0",
+      "published": "2026-09-17",
+      "note": "coding agent, trained from Qwen 3.5 4B",
+      "reasoning": true,
+      "tools": true,
+      "sees": false,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "FrogNano-4B-2609-Q8_0.gguf",
+        "url": "https://huggingface.co/bartowski/FrogNano-4B-2609-GGUF/resolve/58fde9897fc4a033db76ad65af400237f6033d8c/FrogNano-4B-2609-Q8_0.gguf",
+        "size": 4622130976,
+        "sha256": "ea42d264c21d88b9bf6ce583bb3fd4dfddb22eb5b30efba9e305c56f75974c86"
+      }
+    },
+    "granite-4.2-3b": {
+      "label": "Granite 4.2 3B",
+      "parameters": 3.7,
+      "licence": "Apache 2.0",
+      "published": "2026-08-07",
+      "note": "general, tools",
+      "reasoning": true,
+      "tools": true,
+      "sees": false,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "granite-4.2-3b-Q8_0.gguf",
+        "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-GGUF/resolve/c40945d71cd90f249a56985e8155551a9188dc30/granite-4.2-3b-Q8_0.gguf",
+        "size": 3892651552,
+        "sha256": "fbe986738041418e26de9e123ba740cb654931f85bf572a71bd01f9e6b85e53d"
+      }
+    },
+    "minicpm5-2b": {
+      "label": "MiniCPM5 2B",
+      "parameters": 2.5,
+      "licence": "Apache 2.0",
+      "published": "2026-09-06",
+      "note": "general, tools",
+      "reasoning": true,
+      "tools": true,
+      "sees": false,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "MiniCPM5-2B-Q8_0.gguf",
+        "url": "https://huggingface.co/openbmb/MiniCPM5-2B-GGUF/resolve/b74025117049301344ce12fd704b2059fda58811/MiniCPM5-2B-Q8_0.gguf",
+        "size": 2679710688,
+        "sha256": "c5415f8989bf88a8288f1b55a3cc371af53c07b0faa220a63bd7a990cfaba078"
+      }
+    }
+  }
+}
