@@ -23,6 +23,42 @@
         "sha256": "8f6b24182258205e9e01e21f1f24a1f208c1e8115578825d202ce39976af20b6"
       }
     },
+    "bielik-1.5b": {
+      "label": "Bielik 1.5B v3",
+      "parameters": 1.6,
+      "licence": "Apache 2.0, with terms of use",
+      "published": "2025-04-18",
+      "note": "made for Polish",
+      "reasoning": false,
+      "tools": false,
+      "sees": false,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "Bielik-1.5B-v3.0-Instruct.Q8_0.gguf",
+        "url": "https://huggingface.co/speakleash/Bielik-1.5B-v3.0-Instruct-GGUF/resolve/62eb6a7138b5f6e1a03b2ec4852c0c66877d6e96/Bielik-1.5B-v3.0-Instruct.Q8_0.gguf",
+        "size": 1699568288,
+        "sha256": "014fc8a22eb85c557e395476071bacd14dd8c8a69dedb96e5dd17e8bb7cee9c3"
+      }
+    },
+    "bielik-4.5b": {
+      "label": "Bielik 4.5B v3",
+      "parameters": 4.8,
+      "licence": "Apache 2.0, with terms of use",
+      "published": "2025-04-18",
+      "note": "made for Polish",
+      "reasoning": false,
+      "tools": false,
+      "sees": false,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "Bielik-4.5B-v3.0-Instruct.Q8_0.gguf",
+        "url": "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct-GGUF/resolve/a1b7791d16a0466600eaac625654260b57321229/Bielik-4.5B-v3.0-Instruct.Q8_0.gguf",
+        "size": 5061215424,
+        "sha256": "77eafc61197b394566939c7963c66861bb284eec6b183c56f5e531116b724aa6"
+      }
+    },
     "qwen3.5-2b": {
       "label": "Qwen 3.5 2B",
       "parameters": 2.3,
@@ -45,6 +81,30 @@
         "url": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/5d6d00d4a1799638a6a3e338739833dfe807a03f/mmproj-F16.gguf",
         "size": 668227264,
         "sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7"
+      }
+    },
+    "qwen3.5-4b": {
+      "label": "Qwen 3.5 4B",
+      "parameters": 4.7,
+      "licence": "Apache 2.0",
+      "published": "2026-02-27",
+      "note": "general, sees images",
+      "reasoning": true,
+      "tools": true,
+      "sees": true,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "Qwen3.5-4B-Q8_0.gguf",
+        "url": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/Qwen3.5-4B-Q8_0.gguf",
+        "size": 4482403264,
+        "sha256": "1b19cef95f45262988c3a82319cc0018022ef4a930ee11182425023587cd2ca5"
+      },
+      "projector": {
+        "file": "mmproj-Qwen3.5-4B-Q8_0.gguf",
+        "url": "https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/mmproj-Qwen3.5-4B-Q8_0.gguf",
+        "size": 366894560,
+        "sha256": "5a5ba634d46f9888599963bfc52194eadf099e1efdbee46d71957d911cf62654"
       }
     },
     "nemotron-3-nano-4b": {
