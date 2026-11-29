@@ -1,0 +1,375 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Set up",
+      "type": "process",
+      "command": "pwsh",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/setup.ps1"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Chat",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "chat.py",
+        "${input:model}",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Lab 01: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab01",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Run a model and measure its speed"
+    },
+    {
+      "label": "Lab 02: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab02",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "The same questions in English and in Polish"
+    },
+    {
+      "label": "Lab 03: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab03",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Reasoning on and off"
+    },
+    {
+      "label": "Lab 04: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab04",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Let the model call a tool"
+    },
+    {
+      "label": "Lab 05: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab05",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Text to JSON, with and without a schema"
+    },
+    {
+      "label": "Lab 06: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab06",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Answer from a document, or admit a gap"
+    },
+    {
+      "label": "Lab 07: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab07",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Code that has to pass tests"
+    },
+    {
+      "label": "Lab 08: Run",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab08",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "All models in one table"
+    },
+    {
+      "label": "Choose a lab and a model",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "${input:lab}",
+        "${input:models}",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Any lab with any model"
+    },
+    {
+      "label": "Compare all models",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "lab08",
+        "all",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Serve a model for other programs",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "serve.py",
+        "${input:model}",
+        "${input:device}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true,
+        "clear": true
+      },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "model",
+      "type": "pickString",
+      "description": "Which model?",
+      "options": [
+        "lfm3-1.7b",
+        "bielik-1.5b",
+        "bielik-4.5b",
+        "qwen3.5-2b",
+        "qwen3.5-4b",
+        "nemotron-3-nano-4b",
+        "frognano-4b",
+        "granite-4.2-3b",
+        "minicpm5-2b",
+        "lfm3-omni-2b"
+      ],
+      "default": "qwen3.5-2b"
+    },
+    {
+      "id": "models",
+      "type": "pickString",
+      "description": "Which model?",
+      "options": [
+        "all",
+        "lfm3-1.7b",
+        "bielik-1.5b",
+        "bielik-4.5b",
+        "qwen3.5-2b",
+        "qwen3.5-4b",
+        "nemotron-3-nano-4b",
+        "frognano-4b",
+        "granite-4.2-3b",
+        "minicpm5-2b",
+        "lfm3-omni-2b"
+      ],
+      "default": "qwen3.5-2b"
+    },
+    {
+      "id": "lab",
+      "type": "pickString",
+      "description": "Which lab?",
+      "options": [
+        {
+          "label": "1: speed",
+          "value": "lab01"
+        },
+        {
+          "label": "2: English and Polish",
+          "value": "lab02"
+        },
+        {
+          "label": "3: reasoning",
+          "value": "lab03"
+        },
+        {
+          "label": "4: tools",
+          "value": "lab04"
+        },
+        {
+          "label": "5: JSON",
+          "value": "lab05"
+        },
+        {
+          "label": "6: questions about a document",
+          "value": "lab06"
+        },
+        {
+          "label": "7: code",
+          "value": "lab07"
+        },
+        {
+          "label": "8: comparison",
+          "value": "lab08"
+        }
+      ],
+      "default": "lab01"
+    },
+    {
+      "id": "device",
+      "type": "pickString",
+      "description": "Where should the model run?",
+      "options": [
+        {
+          "label": "Processor",
+          "value": "--cpu"
+        },
+        {
+          "label": "Graphics card",
+          "value": "--gpu"
+        }
+      ],
+      "default": "--cpu"
+    }
+  ]
+}

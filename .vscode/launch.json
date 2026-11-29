@@ -1,0 +1,139 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chat",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/chat.py",
+      "args": [
+        "${input:model}",
+        "${input:device}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Lab",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "${input:lab}",
+      "args": [
+        "${input:models}",
+        "${input:device}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Server",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/serve.py",
+      "args": [
+        "${input:model}",
+        "${input:device}"
+      ],
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "model",
+      "type": "pickString",
+      "description": "Which model?",
+      "options": [
+        "lfm3-1.7b",
+        "bielik-1.5b",
+        "bielik-4.5b",
+        "qwen3.5-2b",
+        "qwen3.5-4b",
+        "nemotron-3-nano-4b",
+        "frognano-4b",
+        "granite-4.2-3b",
+        "minicpm5-2b",
+        "lfm3-omni-2b"
+      ],
+      "default": "qwen3.5-2b"
+    },
+    {
+      "id": "models",
+      "type": "pickString",
+      "description": "Which model?",
+      "options": [
+        "all",
+        "lfm3-1.7b",
+        "bielik-1.5b",
+        "bielik-4.5b",
+        "qwen3.5-2b",
+        "qwen3.5-4b",
+        "nemotron-3-nano-4b",
+        "frognano-4b",
+        "granite-4.2-3b",
+        "minicpm5-2b",
+        "lfm3-omni-2b"
+      ],
+      "default": "qwen3.5-2b"
+    },
+    {
+      "id": "lab",
+      "type": "pickString",
+      "description": "Which lab?",
+      "options": [
+        {
+          "label": "1: speed",
+          "value": "lab01"
+        },
+        {
+          "label": "2: English and Polish",
+          "value": "lab02"
+        },
+        {
+          "label": "3: reasoning",
+          "value": "lab03"
+        },
+        {
+          "label": "4: tools",
+          "value": "lab04"
+        },
+        {
+          "label": "5: JSON",
+          "value": "lab05"
+        },
+        {
+          "label": "6: questions about a document",
+          "value": "lab06"
+        },
+        {
+          "label": "7: code",
+          "value": "lab07"
+        },
+        {
+          "label": "8: comparison",
+          "value": "lab08"
+        }
+      ],
+      "default": "lab01"
+    },
+    {
+      "id": "device",
+      "type": "pickString",
+      "description": "Where should the model run?",
+      "options": [
+        {
+          "label": "Processor",
+          "value": "--cpu"
+        },
+        {
+          "label": "Graphics card",
+          "value": "--gpu"
+        }
+      ],
+      "default": "--cpu"
+    }
+  ]
+}

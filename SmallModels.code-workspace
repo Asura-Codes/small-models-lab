@@ -1,0 +1,34 @@
+{
+  "folders": [
+    {
+      "name": "small-models-lab",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
+    "files.exclude": {
+      "**/__pycache__": true,
+      ".venv": true
+    },
+    "search.exclude": {
+      "models": true,
+      "tools": true,
+      "logs": true
+    },
+    "files.watcherExclude": {
+      "**/models/**": true,
+      "**/tools/**": true,
+      "**/.venv/**": true
+    },
+    "files.eol": "\n"
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-python.vscode-pylance",
+      "ms-python.debugpy"
+    ]
+  }
+}
