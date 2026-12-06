@@ -1,8 +1,8 @@
 {
   "llama_cpp": {
-    "version": "b12400",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12400/llama-b12400-bin-win-vulkan-x64.zip",
-    "sha256": "0574451721e7084bec76ceef65d28c351bc6fc19ca395efd4394c046e25a1f4a"
+    "version": "b13026",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13026/llama-b13026-bin-win-vulkan-x64.zip",
+    "sha256": "71bd2f346378356ce0bc47fad524d366e6a1e24b6d1d3271f88e5a58ea4143b0"
   },
   "models": {
     "lfm3-1.7b": {
