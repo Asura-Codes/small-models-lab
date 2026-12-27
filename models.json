@@ -1,8 +1,8 @@
 {
   "llama_cpp": {
-    "version": "b13026",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13026/llama-b13026-bin-win-vulkan-x64.zip",
-    "sha256": "71bd2f346378356ce0bc47fad524d366e6a1e24b6d1d3271f88e5a58ea4143b0"
+    "version": "b13733",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13733/llama-b13733-bin-win-vulkan-x64.zip",
+    "sha256": "c06aa333603a04de06e0689de24bb2ce04c1f85f8ce7ff980a9adf7073c3fb60"
   },
   "models": {
     "lfm3-1.7b": {
@@ -177,6 +177,24 @@
         "url": "https://huggingface.co/openbmb/MiniCPM5-2B-GGUF/resolve/b74025117049301344ce12fd704b2059fda58811/MiniCPM5-2B-Q8_0.gguf",
         "size": 2679710688,
         "sha256": "c5415f8989bf88a8288f1b55a3cc371af53c07b0faa220a63bd7a990cfaba078"
+      }
+    },
+    "aion-1.0-2.3b": {
+      "label": "Aion 1.0 Instruct 2.3B",
+      "parameters": 2.3,
+      "licence": "MIT",
+      "published": "2026-11-18",
+      "note": "text work on Windows",
+      "reasoning": false,
+      "tools": true,
+      "sees": false,
+      "hears": false,
+      "speaks": false,
+      "model": {
+        "file": "Aion-1.0-Instruct-2.3B-Q8_0.gguf",
+        "url": "https://huggingface.co/Xylolabs/Aion-1.0-Instruct-2.3B-GGUF/resolve/98924a389c73070174d6f857e19386f2e6328bb0/Aion-1.0-Instruct-2.3B-Q8_0.gguf",
+        "size": 2440508736,
+        "sha256": "dc9c37bf40725e18aa6a610c5a9dbbf731c17cbdf208aad38328bf201714db36"
       }
     },
     "lfm3-omni-2b": {
