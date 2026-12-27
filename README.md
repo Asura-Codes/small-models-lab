@@ -34,10 +34,57 @@ Start with lab 1. After that you can choose what interests you.
 | `frognano-4b` | FrogNano 4B | 4.6 GB | coding agent, trained from Qwen 3.5 4B | Apache 2.0 |
 | `granite-4.2-3b` | Granite 4.2 3B | 3.9 GB | general, tools | Apache 2.0 |
 | `minicpm5-2b` | MiniCPM5 2B | 2.7 GB | general, tools | Apache 2.0 |
+| `aion-1.0-2.3b` | Aion 1.0 Instruct 2.3B | 2.4 GB | text work on Windows | MIT |
 | `lfm3-omni-2b` | LFM3 Omni 2B | 2.4 GB | sees, hears and speaks | LFM Open License 1.0 |
 
 All models run with 8 bits per parameter (`Q8_0`), so that the comparison is fair. A model is downloaded when you use
 it for the first time. The exact files and their checksums are in [models.json](models.json).
+
+## Results
+
+| Model | Writes | English | Polish | Puzzles | with reasoning | Tools | JSON | Document | Admits gaps | Code |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| LFM3 1.7B | 120 tok/s | 16/20 | 10/20 | 9/10 | 9/10 | 10/10 | 25/25 | 1/6 | 4/4 | 8/8 |
+| Bielik 1.5B v3 | 156 tok/s | 13/20 | 14/20 | - | - | - | 21/25 | 5/6 | 4/4 | 6/8 |
+| Bielik 4.5B v3 | 58 tok/s | 18/20 | 18/20 | - | - | - | 25/25 | 5/6 | 4/4 | 7/8 |
+| Qwen 3.5 2B | 113 tok/s | 15/20 | 8/20 | 4/10 | 3/10 | 10/10 | 25/25 | 5/6 | 4/4 | 5/8 |
+| Qwen 3.5 4B | 60 tok/s | 20/20 | 20/20 | 10/10 | 9/10 | 10/10 | 25/25 | 6/6 | 4/4 | 7/8 |
+| Nemotron 3 Nano 4B | 64 tok/s | 17/20 | 11/20 | 5/10 | 10/10 | 10/10 | 23/25 | 5/6 | 4/4 | 8/8 |
+| FrogNano 4B | 61 tok/s | 20/20 | 19/20 | 10/10 | 9/10 | 10/10 | 25/25 | 6/6 | 4/4 | 8/8 |
+| Granite 4.2 3B | 76 tok/s | 17/20 | 12/20 | 7/10 | 10/10 | 8/10 | 25/25 | 5/6 | 4/4 | 8/8 |
+| MiniCPM5 2B | 97 tok/s | 16/20 | 6/20 | 9/10 | 10/10 | 8/10 | 22/25 | 5/6 | 4/4 | 8/8 |
+| Aion 1.0 Instruct 2.3B | 111 tok/s | 19/20 | 8/20 | - | - | 8/10 | 23/25 | 5/6 | 4/4 | 5/8 |
+| LFM3 Omni 2B | 127 tok/s | 18/20 | 15/20 | - | - | 9/10 | 25/25 | 6/6 | 3/4 | 8/8 |
+
+Measured on a laptop with an NVIDIA RTX 5050 graphics card (8 GB) and the Vulkan version of llama.cpp b13733. Between
+two runs, the speeds differed by up to 16 percent and the scores not at all. On a processor, writing is several times
+slower. `-` means that the lab left the model out: labs 3 and 4 need a reasoning
+mode and a place for tools.
+
+What the columns mean:
+
+| Column | What it counts |
+|---|---|
+| Writes | Tokens per second, the middle of three runs. A token is a word or a part of a word |
+| English, Polish | Right answers to the same 20 questions about facts, asked in each language. An answer with more than 20 words does not count, even if it contains the right word |
+| Puzzles, with reasoning | Right results of 10 puzzles, first without and then with reasoning |
+| Tools | 8 requests that need a tool with the right arguments, and 2 that need none |
+| JSON | Right fields in 5 orders with 5 fields each, with a schema |
+| Document | Right answers to 6 questions about a text |
+| Admits gaps | 4 questions that the text does not answer, and the model says so |
+| Code | Python functions, out of 8, that pass all their tests |
+
+The Polish column counts the right answers to 20 questions. It does not measure how well a model writes Polish. The
+tests are small, and each question was asked once, so a difference of one or two points says little.
+
+- **All-round:** Qwen 3.5 4B and FrogNano 4B have the most right answers. FrogNano also passed all code tasks.
+- **Long answers:** LFM3 1.7B often writes more than 20 words in Polish, which explains most of its lost points there.
+- **Questions in Polish:** Qwen 3.5 4B, FrogNano 4B and Bielik 4.5B know most answers. Of the smallest models, LFM3
+  Omni 2B and Bielik 1.5B do best, and Bielik 1.5B is the only model with more right answers in Polish than in
+  English.
+- **Reasoning:** it helps Nemotron and Granite most. Qwen 3.5 2B gets stuck in its own thoughts.
+- **Documents:** LFM3 1.7B is too careful and says that the answer is missing. Lab 6 shows how one sentence changes
+  that.
 
 ## Requirements
 
